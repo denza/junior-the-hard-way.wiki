@@ -28,7 +28,11 @@ https://www.youtube.com/watch?v=CHjXtRrhqxc&list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX
 Basic overview of an app:
 https://www.youtube.com/watch?v=lcD0CDurxas&list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX1IK&index=4
 
+# Models for a simple Blog application
 
+For our app we will start with two models: 
+* Blog model
+* Post model
 
 
 
