@@ -10,7 +10,7 @@ The following topics will be covered:
 * User authentication and blog authorization
 * Enabling comments on posts
 * Simple like system (many to many and java script)
-* Search form via tags or categories
+* Search for posts and blogs
 * Theme implementation 
 * Social login
 
