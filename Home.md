@@ -4,7 +4,9 @@ Welcome to the junior-the-hard-way wiki!
 
 The following topics will be covered:
 *GitHub
+
 *Django
+
 *How to start a Django project
 *Models for a simple Blog application
 *User authentication and blog authorization
