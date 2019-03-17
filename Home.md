@@ -30,7 +30,13 @@ https://www.youtube.com/watch?v=lcD0CDurxas&list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX
 
 # Models for a simple Blog application
 
-For our app we will start with two models: 
+To implement models first we need to set up our database and learn about migrations.
+This is covered in tutorials 6-10:
+https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX1IK
+
+It is also recommended to create an admin page because we can view all our data there, as well as change it without the API. How to create one is covered in the 11th tutorial of the link above.
+
+For our application we are going to create two models at the moment:
 * Blog model
 * Post model
 
