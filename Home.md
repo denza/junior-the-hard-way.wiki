@@ -34,8 +34,6 @@ To implement models first we need to set up our database and learn about migrati
 This is covered in tutorials 6-10:
 https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX1IK
 
-It is also recommended to create an admin page because we can view all our data there, as well as change it without the API. How to create one is covered in the 11th tutorial of the link above.
-
 First let's create a blog app in our project file with the following code:
 ```
 py manage.py startapp blog
@@ -97,3 +95,14 @@ Running migrations:
   Applying blog.0001_initial... OK
 ```
 
+Now let's run the DB shell and add some data:
+```
+>>> from blog.models import Blog, Post
+>>> blog = Blog(blog_title="My blog")
+>>> blog.save()
+>>> blog = Blog(blog_title="My second blog")
+>>> blog.save()
+>>> Blog.objects.all()
+<QuerySet [<Blog: My blog>, <Blog: My second blog>]>
+```
+As we can see our data got added to the database.
