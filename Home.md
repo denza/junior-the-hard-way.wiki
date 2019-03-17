@@ -77,5 +77,18 @@ class Post(models.Model):
 ```
 In the later stages of this project we are going to add more data to each model.
 
-Migrate the changes into the DB and now run the DB shell. Here add some data:
+Migrate the changes into the DB.
+```
+PS C:\Users\###\tutorial> py manage.py startapp blog
+PS C:\Users\###\tutorial> py manage.py makemigrations
+Migrations for 'blog':
+  blog\migrations\0001_initial.py
+    - Create model Blog
+    - Create model Post
+PS C:\Users\###\tutorial> py manage.py migrate
+Operations to perform:
+  Apply all migrations: admin, auth, blog, contenttypes, sessions
+Running migrations:
+  Applying blog.0001_initial... OK
+```
 
