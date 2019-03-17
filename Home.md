@@ -40,7 +40,20 @@ For our application we are going to create two models at the moment:
 * Blog model
 * Post model
 
+To define or models we should write something like this in the models.py file of our app:
+`class Blog(models.Model):
+    blog_title = models.CharField(max_length = 50)
+    creation_date = models.DateTimeField(auto_now_add = True)`
 
 
+`class Post(models.Model):`
+    `user = models.ForeignKey(User, on_delete = models.CASCADE) `
+    `blog = models.ForeignKey(Blog, on_delete = models.CASCADE)`
+    `likes = models.ManyToManyField(User, related_name="post_likes", blank=True)`
+    `post_title = models.CharField(max_length = 50)`
+    `post_text = models.TextField()`
+    `tags = TaggableManager()`
+    `picture = models.FileField(null=True, blank=True)`
+    `creation_date = models.DateTimeField(auto_now_add = True)`
 
 
