@@ -40,6 +40,19 @@ First let's create a blog app in our project file with the following code:
 ```
 py manage.py startapp blog
 ```
+After that we have to let our Django project know that we added an app. In setting.py : 
+```
+INSTALLED_APPS = [
+    'blog.apps.BlogConfig', # <----- Add this
+
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+]
+```
 
 For our application we are going to create two models at the moment:
 * Blog model
