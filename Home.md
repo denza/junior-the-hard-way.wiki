@@ -62,8 +62,7 @@ class Post(models.Model):
     post_title = models.CharField(max_length = 50)
     post_text = models.TextField()
 ```
-_ Note: _
-_ In the later stages of this project we are going to add more data to each model. _
+In the later stages of this project we are going to add more data to each model.
 
 Migrate the changes into the DB and now run the DB shell. Here add some data:
 
