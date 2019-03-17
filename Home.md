@@ -41,9 +41,11 @@ For our application we are going to create two models at the moment:
 * Post model
 
 To define or models we should write something like this in the models.py file of our app:
-`class Blog(models.Model):
+`
+class Blog(models.Model):
     blog_title = models.CharField(max_length = 50) 
-    creation_date = models.DateTimeField(auto_now_add = True)`
+    creation_date = models.DateTimeField(auto_now_add = True)
+`
 
 
 `class Post(models.Model):`
