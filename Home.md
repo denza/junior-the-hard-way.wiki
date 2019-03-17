@@ -58,7 +58,7 @@ For our application we are going to create two models at the moment:
 * Blog model
 * Post model
 
-Every blog in our application will have many posts that belong to him, so we are going to make an one to many relationship between the blog model and the post model.
+Every blog in our application will have many posts that belong to him, so we are going to make an one to many relationship between the blog model and the post model. Also it is good to define the `__str__(self)` method, so that we get the data printed when we do a query in the shell.
 
 To define or models we should write something like this in the models.py file of our app:
 
