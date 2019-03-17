@@ -36,9 +36,16 @@ https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBlmzzFcLgDhKTTfNLfX1IK
 
 It is also recommended to create an admin page because we can view all our data there, as well as change it without the API. How to create one is covered in the 11th tutorial of the link above.
 
+First let's create a blog app in our project file with the following code:
+```
+py manage.py startapp blog
+```
+
 For our application we are going to create two models at the moment:
 * Blog model
 * Post model
+
+Every blog in our application will have many posts that belong to him, so we are going to make an one to many relationship between the blog model and the post model.
 
 To define or models we should write something like this in the models.py file of our app:
 
@@ -55,4 +62,8 @@ class Post(models.Model):
     post_title = models.CharField(max_length = 50)
     post_text = models.TextField()
 ```
+_Note:_
+_In the later stages of this project we are going to add more data to each model. _
+
+Migrate the changes into the DB and now run the DB shell. Here add some data:
 
