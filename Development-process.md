@@ -1,4 +1,4 @@
-# Fundamentals of development process 
+# Development process 
 
 # Topics
 
