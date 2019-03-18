@@ -1,6 +1,7 @@
-# Project management
+# Fundamentals of development process 
 
-# Resources
+# Topics
 
-* https://www.atlassian.com/agile/kanban
-* https://www.atlassian.com/agile/scrum 
+* [Kanban](https://www.atlassian.com/agile/kanban)
+* [Scrum](https://www.atlassian.com/agile/scrum )
+* [Git](https://www.atlassian.com/git/tutorials)
