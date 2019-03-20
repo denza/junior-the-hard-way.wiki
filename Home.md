@@ -14,8 +14,6 @@ The following topics will be covered:
 * Theme implementation 
 * Social login
 
-# GitHub
-
 
 # Django
 
