@@ -9,7 +9,7 @@ from django.urls import path, include <----- add these imports
 
 urlpatterns = [
  path('admin/', admin.site.urls),
- path('',include('blogapp.urls')), <----- add this
+ path('',include('blog.urls')), <----- add this
 ]
 ```
 
@@ -30,15 +30,17 @@ Next we are going to create our view in the `views.py` file in the blog applicat
 
 ```
 from django.shortcuts import render
-from models import Blog
+from .models import Blog
 from django.views import View
 
 class IndexView(View):
     def get(self, request):
         context = { 'all_blogs' : Blog.objects.all}
-        return render(request, 'blogapp/index.html', context )
+        return render(request, 'index.html', context )
 ```   
 
 We are defining the get method of the request. We need to pass our data to the view for witch we are going to use python dictionary. We defined it's name as `context`, and inside the template that we will create we can access the blog objects via the `all_blogs` variable.
 
 We pass three parameters to our render method which is the request, the location of the template which we are going to use and the data needed to fill the template.
+
+Now all we have to do is create a HTML template do display our data. We will create a folder named templates (Django looks for templates in this folder) in our app folder and there we will create our `index.html` file.
