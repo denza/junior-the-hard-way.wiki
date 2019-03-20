@@ -1,6 +1,6 @@
 # Views and URLs
 
-A view is a function that we use to return some html. Every view is connected to an URL, when the user requests a certain URL the view function (or  class) returns some sort of html. We can also create a template and pass down arguments to it.
+A view is a method that we use to return some html. Every view is connected to an URL, when the user requests a certain URL the view method (or  class) returns some sort of html. We can also create a template and pass down arguments to it.
 
 First thing that we have to do is update our main `urls.py` file:
 
@@ -39,4 +39,5 @@ class IndexView(View):
         return render(request, 'blogapp/index.html', context )
 ```   
 
-
+We are defining the get method of the request. We need to pass our data to the view for witch we are going to use python dictionary. We defined it's name as `context`, and inside the template that we will create we can access the blog objects via the `all_blogs` variable.
+We pass three parameters to our render method which is the request, the location of the template which we are going to use and the data needed to fill the template.
