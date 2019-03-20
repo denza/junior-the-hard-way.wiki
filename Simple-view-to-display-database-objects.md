@@ -2,7 +2,7 @@
 
 A view is a function that we use to return some html. Every view is connected to an URL, when the user requests a certain URL the view function (or  class) returns some sort of html. We can also create a template and pass down arguments to it.
 
-First thing that we have to do is update our main 'urls.py' file:
+First thing that we have to do is update our main `urls.py` file:
 
 ```
 from django.urls import path, include <----- add these imports
@@ -13,7 +13,7 @@ urlpatterns = [
 ]
 ```
 
-Next we need to create a file in our project app called 'urls.py':
+Next we need to create a file in our project app called `urls.py`:
 ```
 from django.urls import path, include
 from . import views
@@ -26,7 +26,7 @@ urlpatterns = [
 ]
 ```
 
-Next we are going to create our view in the 'views.py' file in the blog application folder:
+Next we are going to create our view in the `views.py` file in the blog application folder:
 
 ```
 from django.shortcuts import render
