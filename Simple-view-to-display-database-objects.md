@@ -26,7 +26,7 @@ urlpatterns = [
 ]
 ```
 
-Next we are going to create our view:
+Next we are going to create our view in the 'views.py' file in the blog application folder:
 
 ```
 from django.shortcuts import render
