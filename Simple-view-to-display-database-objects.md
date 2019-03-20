@@ -4,7 +4,9 @@ A view is a function that we use to return some html. Every view is connected to
 
 First thing that we have to do is update our main 'url.py' file:
 
-```urlpatterns = [
-   path('admin/', admin.site.urls),
- path('',include('blogapp.urls')),
-]```
+```
+urlpatterns = [
+ path('admin/', admin.site.urls),
+ path('',include('blogapp.urls')), <----- add this
+]
+```
