@@ -40,4 +40,5 @@ class IndexView(View):
 ```   
 
 We are defining the get method of the request. We need to pass our data to the view for witch we are going to use python dictionary. We defined it's name as `context`, and inside the template that we will create we can access the blog objects via the `all_blogs` variable.
+
 We pass three parameters to our render method which is the request, the location of the template which we are going to use and the data needed to fill the template.
