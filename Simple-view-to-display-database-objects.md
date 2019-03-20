@@ -53,8 +53,8 @@ Now all we have to do is create a HTML template do display our data. We will cre
 ```
 
 After launching the server and going to `http://localhost:8000/` it should display this:
-`
+```
 My blog 
 My second blog 
-`
+```
 
