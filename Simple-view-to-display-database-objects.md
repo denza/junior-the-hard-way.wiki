@@ -1,4 +1,4 @@
-# Views
+# Views and URLs
 
 A view is a function that we use to return some html. Every view is connected to an URL, when the user requests a certain URL the view function (or  class) returns some sort of html. We can also create a template and pass down arguments to it.
 
