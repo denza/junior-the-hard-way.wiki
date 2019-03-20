@@ -28,7 +28,7 @@ urlpatterns = [
 
 Next we are going to create our view:
 
-'''
+```
 from django.shortcuts import render
 from models import Blog
 from django.views import View
@@ -37,6 +37,6 @@ class IndexView(View):
     def get(self, request):
         context = { 'all_blogs' : Blog.objects.all}
         return render(request, 'blogapp/index.html', context )
-'''       
+```   
 
 
