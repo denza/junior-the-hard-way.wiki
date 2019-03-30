@@ -1,1 +1,0 @@
-It is a good idea to create an admin page, where we can monitor our database data.
