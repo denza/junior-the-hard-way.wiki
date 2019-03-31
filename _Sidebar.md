@@ -1,1 +1,1 @@
-[https://github.com/denza/junior-the-hard-way/wiki/1.-Home] Home
+[Home](https://github.com/denza/junior-the-hard-way/wiki/1.-Home) 
