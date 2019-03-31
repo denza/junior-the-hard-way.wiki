@@ -1,1 +1,2 @@
-[Home](https://github.com/denza/junior-the-hard-way/wiki/1.-Home) 
+[Home](https://github.com/denza/junior-the-hard-way/wiki/Home) 
+[Development process] ()
