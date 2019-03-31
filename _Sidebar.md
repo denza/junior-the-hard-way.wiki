@@ -7,3 +7,5 @@
 [Simple view to display database objects](https://github.com/denza/junior-the-hard-way/wiki/Simple-view-to-display-database-objects)
 
 [Displaying model details](https://github.com/denza/junior-the-hard-way/wiki/Displaying-model-details)
+
+[Creating and displaying related models](https://github.com/denza/junior-the-hard-way/wiki/Creating-and-displaying-related-models)
