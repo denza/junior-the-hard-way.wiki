@@ -1,7 +1,7 @@
 [Home](https://github.com/denza/junior-the-hard-way/wiki/Home)
 
-[Development process] (https://github.com/denza/junior-the-hard-way/wiki/Development-process)
+[Development process](https://github.com/denza/junior-the-hard-way/wiki/Development-process)
 
-[Model creation and DB shell] (https://github.com/denza/junior-the-hard-way/wiki/Model-creation-and-DB-shell)
+[Model creation and DB shell](https://github.com/denza/junior-the-hard-way/wiki/Model-creation-and-DB-shell)
 
-[Simple view to display database objects] (https://github.com/denza/junior-the-hard-way/wiki/Simple-view-to-display-database-objects)
+[Simple view to display database objects](https://github.com/denza/junior-the-hard-way/wiki/Simple-view-to-display-database-objects)
