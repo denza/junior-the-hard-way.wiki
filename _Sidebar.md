@@ -15,3 +15,5 @@
 [Admin page](https://github.com/denza/junior-the-hard-way/wiki/Admin-page)
 
 [Generic views](https://github.com/denza/junior-the-hard-way/wiki/Generic-views)
+
+[User authentication](https://github.com/denza/junior-the-hard-way/wiki/User-authentication)
