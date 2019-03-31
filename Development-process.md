@@ -1,4 +1,3 @@
-# Development process 
 
 # Topics
 
