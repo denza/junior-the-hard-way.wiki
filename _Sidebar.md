@@ -13,3 +13,5 @@
 [Raising a HTTP 404 error](https://github.com/denza/junior-the-hard-way/wiki/Raising-a-HTTP-404-error)
 
 [Admin page](https://github.com/denza/junior-the-hard-way/wiki/Admin-page)
+
+[Generic views](https://github.com/denza/junior-the-hard-way/wiki/Generic-views)
