@@ -1,5 +1,4 @@
-# Views and URLs
-
+# Intro
 A view is a method that we use to return some html. Every view is connected to an URL, when the user requests a certain URL the view method (or  class) returns some sort of html. We can also create a template and pass down arguments to it.
 
 ## URLs
