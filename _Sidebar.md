@@ -16,7 +16,7 @@
 
 [Admin page](https://github.com/denza/junior-the-hard-way/wiki/Admin-page)
 
-[Homework #2]()
+[Homework #2](https://github.com/denza/junior-the-hard-way/wiki/Homework-%232)
 
 [Generic views](https://github.com/denza/junior-the-hard-way/wiki/Generic-views)
 
