@@ -19,3 +19,4 @@ class DetailView(View):
         return render(request, 'detail.html', context)
 ```
 
+Now if we don't find a Blog object with the specified pk it will throw a 404 error.
