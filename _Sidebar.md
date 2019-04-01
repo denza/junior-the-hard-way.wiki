@@ -8,7 +8,7 @@
 
 [Displaying model details](https://github.com/denza/junior-the-hard-way/wiki/Displaying-model-details)
 
-[Creating and displaying an one to many relationship](hhttps://github.com/denza/junior-the-hard-way/wiki/Creating-and-displaying-an-one-to-many-relationship)
+[Creating and displaying one to many relationship](hhttps://github.com/denza/junior-the-hard-way/wiki/Creating-and-displaying-an-one-to-many-relationship)
 
 [Raising a HTTP 404 error](https://github.com/denza/junior-the-hard-way/wiki/Raising-a-HTTP-404-error)
 
