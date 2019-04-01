@@ -8,7 +8,7 @@
 
 [Displaying model details](https://github.com/denza/junior-the-hard-way/wiki/Displaying-model-details)
 
-[Homework #1]()
+[Homework #1](https://github.com/denza/junior-the-hard-way/wiki/Homework-%231)
 
 [Creating and displaying an one to many relationship](https://github.com/denza/junior-the-hard-way/wiki/Creating-and-displaying-an-one-to-many-relationship)
 
