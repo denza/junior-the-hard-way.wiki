@@ -40,6 +40,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> post.post_title = "My first post in this blog"
 >>> post.post_text = "My first post text"
 >>> post.save()
+>>> post
+<Post: My first post in this blog>
 >>> post = Post()
 >>> post.blog = blog
 >>> post.post_title = "My second post"
