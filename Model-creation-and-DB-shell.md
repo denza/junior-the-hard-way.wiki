@@ -47,7 +47,6 @@ class Blog(models.Model):
         return self.blog_title
 
 class Post(models.Model):
-    blog = models.ForeignKey(Blog, on_delete = models.CASCADE)
     post_title = models.CharField(max_length = 50)
     post_text = models.TextField()
 
