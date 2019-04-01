@@ -1,4 +1,4 @@
-# Models for a simple Blog application
+# Intro
 
 To implement models first we need to set up our database and learn about migrations.
 
