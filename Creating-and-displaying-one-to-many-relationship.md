@@ -69,3 +69,5 @@ We need to change our detail template to:
     <hr>
 {% endfor %}
 ```
+
+Now our detail page will display posts related to our blog.
