@@ -51,8 +51,4 @@ Now all we have to do is create a link which will lead to our detail page.
 
 Here we created links for all our listed blogs. We use these symbols `{% %}` to write code inside our templates. 
 Now we call the url function to create a link from our blog app (blog is the name we specified in `urls.py`) and detail is the name of our url.
-We also pass on the id of our object to the url which we specified before. 
-
-## Homework
-
-After getting this far, try to make related posts to a blog and display them in the details page. This will be the topic of the next page. 
+We also pass on the id of our object to the url which we specified before.  
