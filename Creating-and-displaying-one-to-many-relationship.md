@@ -56,3 +56,16 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 Here we added 2 posts to our blog with the id=4, and 1 do the one with id=5
+
+## Customizing our detail view to display related objects
+
+We need to change our detail template to:
+
+```
+{% for post in blog.post_set.all %}
+    <h2>Post title:{{ post.post_title }} </h2>
+    <br>
+    <h2>Post text:{{ post.post_text }} </h2>
+    <hr>
+{% endfor %}
+```
