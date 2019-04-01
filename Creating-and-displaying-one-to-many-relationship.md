@@ -14,7 +14,7 @@ Here we defined a variable called `blog` that will define our one to many relati
 
 ## Adding some Post objects via DB shell
 
-Related object sets are sets of objects which contain every object that is related to our object. In our case a `Blog ` object will have a `post_set` where we can access all the posts that are related to our selected blog.
+Related object sets are sets of objects which contain every object that is related to our selected object. In our case a `Blog ` object will have a `post_set` where we can access all the posts that are related to our selected blog.
 
 ```
  py manage.py shell
