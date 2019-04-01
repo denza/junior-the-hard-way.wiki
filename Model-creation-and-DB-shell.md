@@ -13,7 +13,7 @@ First let's create a blog app in our project file with the following code:
 ```
 py manage.py startapp blog
 ```
-After that we have to let our Django project know that we added an app. In setting.py : 
+After that we have to let our Django project know that we added an app. In `setting.py` : 
 ```
 INSTALLED_APPS = [
     'blog.apps.BlogConfig', # <----- Add this
@@ -34,7 +34,7 @@ For our application we are going to create two models at the moment:
 
 Every blog in our application will have many posts that belong to him, so we are going to make an one to many relationship between the blog model and the post model. Also it is good to define the `__str__(self)` method, so that we get the data printed when we do a query in the shell.
 
-To define or models we should write something like this in the models.py file of our app:
+To define or models we should write something like this in the `models.py` file of our app:
 
 ```
 from django.db import models
