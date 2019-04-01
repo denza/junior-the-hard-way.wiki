@@ -10,4 +10,4 @@ After creation of those models, register them on the admin page and add a few ob
 
 Also create a details page the posts, where all the post data is displayed, as well as a comment area bellow the post data. In the blog detail page display the category name, the blog picture and related posts.
 
-Happy coding everyone!
+_Happy coding everyone!_
