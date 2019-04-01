@@ -7,3 +7,15 @@ If the user specifies a `pk` inside our link that is not valid, which means that
 We need to import `get_object_or_404`:
 
 ```from django.shortcuts import render, get_object_or_404```
+
+Then we change our detail view:
+
+```
+class DetailView(View):
+    def get(self,request,**kwargs):
+        blog_id = kwargs.get('pk')
+        blog = get_object_or_404(Blog, pk = blog_id)
+        context = {'blog' :  blog}
+        return render(request, 'detail.html', context)
+```
+
