@@ -35,3 +35,10 @@ Now go to ```http://localhost:8000/admin/``` and log in with your information.
 
 After that you should see this screen:
 ![Admin page](https://scontent-vie1-1.xx.fbcdn.net/v/t1.15752-9/56214478_2314674765482664_3048111738483376128_n.png?_nc_cat=101&_nc_ht=scontent-vie1-1.xx&oh=f9d363f37fe1ac4e127f529a1a1a84f5&oe=5D4D5C44)
+
+Here you can click on our models and view existing objects and create, update and delete existing ones.
+
+![Blogs](https://scontent-vie1-1.xx.fbcdn.net/v/t1.15752-9/56659797_330013524317965_1319224420719394816_n.png?_nc_cat=110&_nc_ht=scontent-vie1-1.xx&oh=e52c4feb625e64ee77d73ccdf5035a2d&oe=5D05D0EE)
+
+
+![CRUD](https://scontent-vie1-1.xx.fbcdn.net/v/t1.15752-9/55823745_227397681466564_8960426936333500416_n.png?_nc_cat=107&_nc_ht=scontent-vie1-1.xx&oh=a9a9bb25f200276b55e90b7ba1bccb27&oe=5D4BBB53)
