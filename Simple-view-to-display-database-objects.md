@@ -58,7 +58,7 @@ Now all we have to do is create a HTML template do display our data. We will cre
 {% endfor %}
 ```
 
-After launching the server and going to `http://localhost:8000/` it should display this:
+After launching the server (eith this command `py manage.py runserver`) and going to `http://localhost:8000/` it should display this:
 ```
 My blog 
 My second blog 
