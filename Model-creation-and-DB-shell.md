@@ -77,6 +77,7 @@ Running migrations:
 
 Now let's run the DB shell and add some data:
 ```
+py manage.py shell
 >>> from blog.models import Blog, Post
 >>> blog = Blog(blog_title="My blog")
 >>> blog.save()
